@@ -629,18 +629,24 @@
     .btn-primary {
         padding: 12px 28px;
         border-radius: 10px;
+        border: 1px solid transparent;
         background: var(--accent);
         color: var(--accent-contrast);
         font-size: 14px;
         font-weight: 600;
         box-shadow: 0 4px 12px -4px var(--accent-shadow);
-        transition: box-shadow 0.15s ease, transform 0.15s ease;
+        transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
         display: inline-flex;
         align-items: center;
         gap: 8px;
     }
 
-    .btn-primary:hover:not(:disabled) { box-shadow: 0 8px 20px -6px var(--accent-shadow); transform: translateY(-1px); }
+    .btn-primary:hover:not(:disabled) {
+        background: var(--accent-hover);
+        border-color: var(--accent-hover);
+        box-shadow: 0 8px 20px -6px var(--accent-shadow);
+        transform: translateY(-1px);
+    }
     .btn-primary:active:not(:disabled) { transform: translateY(0); }
 
     /* ---------- Toast ---------- */
