@@ -51,6 +51,7 @@ if __name__ == "__main__":
         width=1040,
         height=720,
         resizable=True,
+        maximized=True,
         min_size=(760, 520),
         text_select=True,
         background_color="#f5f7fa",
